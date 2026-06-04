@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Cumpleaños</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fondo dinámico de estrellas -->
+    <div class="stars-container" id="stars-container"></div>
+
+    <div class="card-container">
+        <!-- Tarjeta Principal -->
+        <div class="birthday-card" id="birthday-card">
+            
+            <!-- Contenedor del Pastel -->
+            <div class="cake-container">
+                <div class="candle">
+                    <div class="flame" id="flame"></div>
+                </div>
+                <div class="cake">
+                    <div class="frosting"></div>
+                </div>
+            </div>
+
+            <!-- Texto de Felicitación -->
+            <h1 class="birthday-text">Happy Birthday Gatito 🥳</h1>
+            
+            <!-- Botón Interactivo -->
+            <button id="action-btn">Pedir un deseo ✨</button>
+        </div>
+
+        <!-- Carta de Amor Oculta -->
+        <div class="love-letter hidden" id="love-letter">
+            <h2>¡Feliz Cumpleaños! 🎉</h2>
+            <p>En este día tan especial, quiero recordarte lo mucho que valoro tu presencia en mi vida. Gracias por tu apoyo incondicional, por las risas compartidas y por ser una persona tan increíble y única.</p>
+            <p>Espero que este nuevo año te traiga muchísimo éxito, felicidad y momentos inolvidables. ¡Que todos tus deseos se cumplan hoy y siempre!</p>
+            <p class="signature">Con mucho aprecio y cariño. ✨</p>
+            <button id="close-letter-btn">Cerrar carta</button>
+        </div>
+
+    </div>
+
+    <!-- Librería externa para el efecto de Confeti -->
+    <script src="https://jsdelivr.net"></script>
+    <!-- ENLACE CORREGIDO USANDO SRC -->
+    <script src="script.js"></script>
+</body>
+</html>
